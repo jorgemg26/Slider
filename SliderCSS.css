@@ -1,0 +1,126 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.Coche1{
+    position: absolute;
+    top: 2vw;
+    animation-name: Coche1;
+    animation-duration: 25s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    width: 60vw;
+    height: auto;
+}
+
+.Coche2{
+    position: absolute;
+    top: 2vw;
+    animation-name: Coche2;
+    animation-duration: 25s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    width: 60vw;
+    height: auto;
+}
+
+.Coche3{
+    position: absolute;
+    top: 2vw;
+    animation-name: Coche3;
+    animation-duration: 25s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    width: 60vw;
+    height: auto;
+}
+
+.Coche4{
+    position: absolute;
+    top: 2vw;
+    animation-name: Coche4;
+    animation-duration: 25s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    width: 60vw;
+    height: auto;
+}
+
+.Coche1Duplicado{
+    position: absolute;
+    top: 2vw;
+    animation-name: Coche1Duplicado;
+    animation-duration: 25s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    width: 60vw;
+    height: auto;
+}
+
+.Coche2Duplicado{
+    position: absolute;
+    top: 2vw;
+    animation-name: Coche2Duplicado;
+    animation-duration: 25s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    width: 60vw;
+    height: auto;
+}
+
+@keyframes Coche1 {
+    0%{
+        left: 0vw;
+    }
+    100%{
+        left: -240vw;
+    }
+}
+
+
+
+@keyframes Coche2 {
+    0%{
+        left: 60vw;
+    }
+    100%{
+        left: -180vw;
+    }
+}
+
+@keyframes Coche3 {
+    0%{
+        left: 120vw;
+    }
+    100%{
+        left: -120vw;
+    }
+}
+
+@keyframes Coche4 {
+    0%{
+        left: 180vw;
+    }
+    100%{
+        left: -60vw;
+    }
+}
+
+@keyframes Coche1Duplicado {
+    0%{
+        left: 240vw;
+    }
+    100%{
+        left: 0vw;
+    }
+}
+
+@keyframes Coche2Duplicado {
+    0%{
+        left: 300vw;
+    }
+    100%{
+        left: 60vw;
+    }
+}
